@@ -1,30 +1,50 @@
 # Academy IT
 
-Academy IT is a project designed for online UX/UI education.
+Responsive HTML/SCSS markup for Academy IT, an online platform for learning the UX/UI design profession or improving your qualifications. The pages were built as ready-made markup for the Blazor framework, to grow into a full app with menus, filtering, user cabinets, purchases and pop-ups.
 
-## Description
+**Live demo:** https://academyuxui.netlify.app
 
-The Academy IT project is a web application designed for online learning of the UX/UI designer profession or for improving qualifications. This repository contains pages prepared for use in the Blazor framework, allowing you to build a full-fledged mobile application with elements such as menus, filtering, user cabinets, purchasing goods, pop-ups, etc.
+## Pages
 
-## Technologies
+| Section | Pages |
+|---|---|
+| Home | [`index.html`](https://academyuxui.netlify.app), plus [`reels.html`](https://academyuxui.netlify.app/reels.html) |
+| Read | [`read.html`](https://academyuxui.netlify.app/read.html) |
+| Learn | [`learn.html`](https://academyuxui.netlify.app/learn.html), plus [`flashcard.html`](https://academyuxui.netlify.app/flashcard.html) |
+| Practice | [`practice.html`](https://academyuxui.netlify.app/practice.html), plus [`weekly-challenges.html`](https://academyuxui.netlify.app/weekly-challenges.html) and [`mentorship-program.html`](https://academyuxui.netlify.app/mentorship-program.html) |
+| Spheri | [`spheri.html`](https://academyuxui.netlify.app/spheri.html), plus [`spheri-flashcard.html`](https://academyuxui.netlify.app/spheri-flashcard.html) |
+| Menu | [`sidebar.html`](https://academyuxui.netlify.app/sidebar.html) |
+| Pop-ups | [`coins-confirmation.html`](https://academyuxui.netlify.app/coins-confirmation.html), [`enroll-confirmation.html`](https://academyuxui.netlify.app/enroll-confirmation.html), [`start-quiz.html`](https://academyuxui.netlify.app/start-quiz.html) |
+
+## Features
+
+- **Adaptive layout** for tablet and mobile, with breakpoints from 480px to 1024px.
+- **Learning sections:** articles, books and daily reads; flashcards, quizzes, terms and webinars; bootcamps, portfolio, weekly challenges and mentorship.
+- **Gamified elements:** coins, reels with reactions, and the Spheri dialog/issues screen.
+- **Structured SCSS.** Shared variables, placeholders and elements (`sass/common/`), one folder of partials per page (`sass/pages/`), and a reusable pagination component.
+- **Plain HTML and CSS, no JavaScript.** Ready to drop into Blazor components.
+- **Compiled CSS** in regular and minified form, with source maps (`css/`).
+
+## Tech stack
 
 - HTML5
-- SCSS
-- Adaptive Web Design (Tablet + Mobile)
+- SCSS (compiled to CSS)
+- Adaptive web design (tablet + mobile)
 
-## Usage
+## Getting started
 
-1. Navigate to the [`index.html`](https://academyuxui.netlify.app) page.
-   - Navigate to the additional page [`reels.html`](https://academyuxui.netlify.app/reels.html).
-2. Navigate to the [`read.html`](https://academyuxui.netlify.app/read.html) page.
-3. Navigate to the [`learn.html`](https://academyuxui.netlify.app/learn.html) page.
-   - Navigate to the additional page [`flashcard.html`](https://academyuxui.netlify.app/flashcard.html).
-4. Navigate to the [`practice.html`](https://academyuxui.netlify.app/practice.html) page.
-   - Navigate to the additional page [`weekly-challenges.html`](https://academyuxui.netlify.app/weekly-challenges.html).
-   - Navigate to the additional page [`mentorship-program.html`](https://academyuxui.netlify.app/mentorship-program.html).
-5. Navigate to the [`spheri.html`](https://academyuxui.netlify.app/spheri.html) page.
-   - Navigate to the additional page [`spheri-flashcard.html`](https://academyuxui.netlify.app/spheri-flashcard.html).
-6. Navigate to the menu page [`sidebar.html`](https://academyuxui.netlify.app/sidebar.html).
-7. Navigate to the popup window [`coins-confirmation.html`](https://academyuxui.netlify.app/coins-confirmation.html).
-8. Navigate to the popup window [`enroll-confirmation.html`](https://academyuxui.netlify.app/enroll-confirmation.html).
-9. Navigate to the popup window [`start-quiz.html`](https://academyuxui.netlify.app/start-quiz.html).
+No build tooling or package.json. Open `index.html` in a browser or serve the folder with any static server. To change the styles, edit `sass/` and compile it to `css/` with any Sass compiler.
+
+## Project structure
+
+```
+├── *.html            # pages and pop-ups
+├── components/       # reusable HTML (pagination)
+├── sass/
+│   ├── common/       # variables, placeholders, base elements
+│   ├── components/   # pagination
+│   ├── pages/        # entry file + partials per page
+│   └── utils/        # helpers
+├── css/              # compiled CSS (+ .min.css and source maps)
+└── images/
+```
