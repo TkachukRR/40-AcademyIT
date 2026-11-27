@@ -1,5 +1,7 @@
 # Academy IT
 
+![Preview](docs/preview.png)
+
 Responsive HTML/SCSS markup for Academy IT, an online platform for learning the UX/UI design profession or improving your qualifications. The pages were built as ready-made markup for the Blazor framework, to grow into a full app with menus, filtering, user cabinets, purchases and pop-ups.
 
 **Live demo:** https://academyuxui.netlify.app
